@@ -3,19 +3,9 @@
   <img width="100%" src="./assets/banner.webp" alt="Steffen Garnås — AI-first product builder · Independent maker. Violet blocks illuminated against a black background.">
 </picture></p>
 
-**Hi, I'm Steffen.** I turn ideas into digital products through AI-assisted development, thoughtful design and creative problem-solving.
+Vibe coder from Norway. Making useful things, automating the boring stuff and experimenting with the rest.
 
-Based in Oslo, Norway, I'm passionate about building useful tools, intelligent automations and creative experiences.
-
-### My toolkit
-
-<p><picture>
-  <source media="(max-width: 500px)" srcset="./assets/toolkit-mobile.png">
-  <source media="(max-width: 960px)" srcset="./assets/toolkit-tablet.png">
-  <img width="100%" src="./assets/toolkit.png" alt="Tools I use — ChatGPT, Codex, Figma, GitHub, PowerShell and Raspberry Pi.">
-</picture></p>
-
-### Featured project
+### Featured projects
 
 <p><a href="https://github.com/steffmeisteren/Facebook-Reels-Enhanced-Player"><picture>
   <source media="(max-width: 500px)" srcset="./assets/reels-mobile.png">
@@ -24,3 +14,11 @@ Based in Oslo, Norway, I'm passionate about building useful tools, intelligent a
 </picture></a></p>
 
 [Installation guide](https://github.com/steffmeisteren/Facebook-Reels-Enhanced-Player#installation) · [Controls](https://github.com/steffmeisteren/Facebook-Reels-Enhanced-Player#controls) · [Source code](https://github.com/steffmeisteren/Facebook-Reels-Enhanced-Player/blob/master/userscripts/Facebook-Reels-Enhanced-Player.user.js)
+
+<p><a href="https://github.com/steffmeisteren/x-media-plus"><picture>
+  <source media="(max-width: 500px)" srcset="./assets/x-media-mobile.svg">
+  <source media="(max-width: 960px)" srcset="./assets/x-media-tablet.svg">
+  <img width="100%" src="./assets/x-media.svg" alt="X Media+. A userscript for smarter playback, audio controls and media downloads. Open the GitHub repository.">
+</picture></a></p>
+
+[Installation guide](https://github.com/steffmeisteren/x-media-plus#installation) · [Features](https://github.com/steffmeisteren/x-media-plus#features) · [Source code](https://github.com/steffmeisteren/x-media-plus/blob/main/x-media-plus.user.js)
